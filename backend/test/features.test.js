@@ -5,7 +5,7 @@ const { linkedWallets } = require('../analysis');
 
 test('extract finds addresses and tx hashes in a ransom note', () => {
   const note = `Your files are encrypted. Send 0.5 BTC to 13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94 or
-    pay USDT to TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t. Receipt: ${'ab'.repeat(32)} and 0x${'cd'.repeat(32)}. Contact us: bhavit@example.com`;
+    pay USDT to TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t. Receipt: ${'ab'.repeat(32)} and 0x${'cd'.repeat(32)}. Contact us: support@example.com`;
   const r = extract(note);
   assert.deepEqual(r.addresses.map(a => a.address).sort(), ['13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94', 'TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t'].sort());
   assert.equal(r.hashes.length, 2);

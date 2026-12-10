@@ -13,12 +13,12 @@
 | Failure mode | Silently fell back to demo data | Honest errors; demos are explicit, labelled **simulated** |
 | Investigation | One wallet | Optional "follow the trail deeper", cross-network scan, replay slider, saved cases, CSV/JSON/PDF export |
 
-### Added since v3.0 (informed by what investigators and victims say is missing)
+### Added since v3.0
 
-Research note: the forum search returned mostly vendor and aggregator pages, not Reddit threads, so these are inferred gaps, not quoted demand. Recurring themes: victims start with a receipt or ransom note, fake "recovery agents" prey on them, traces die at bridges, courts want exportable evidence with provenance, and free tiers keep shrinking (Arkham moved custom labels behind a paywall).
+These features target common gaps in free tracing tools: victims often start with only a receipt or a ransom note, fake "recovery agents" target them, traces stop at bridges, courts want exportable evidence with provenance, and free tiers keep shrinking.
 
 - **Start from anything:** paste a wallet, a **transaction hash** (shows who paid whom, then pick a wallet), or a whole **ransom note** (addresses and hashes are extracted).
-- **Ransomwhere integration:** about 11,000 crowdsourced Bitcoin ransomware addresses with family names, synced daily (disable with `RANSOMWHERE=off`; I could not confirm its license terms, so check them before commercial use).
+- **Ransomwhere integration:** about 11,000 crowdsourced Bitcoin ransomware addresses with family names, synced daily (disable with `RANSOMWHERE=off`; check its license terms before commercial use).
 - **Wallet linking (Bitcoin):** wallets that co-sign a transaction are surfaced as "probably the same owner" (CoinJoin-like transactions excluded).
 - **Evidence pack:** a self-contained HTML report with findings, proof hashes, label provenance, analyst note, method statement and a SHA-256 integrity hash.
 - **My labels:** private, browser-local wallet labels shown in the map, tables and evidence pack.
